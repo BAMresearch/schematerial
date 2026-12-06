@@ -20,7 +20,7 @@ Nothing goes into the crosswalk as accepted unless you accept it.
 Needs Python 3.11 or later and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone git@github.com:EBB2675/schematerial.git
+git clone git@github.com:BAMresearch/schematerial.git
 cd schematerial
 uv venv
 source .venv/bin/activate
